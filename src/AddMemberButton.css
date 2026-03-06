@@ -1,0 +1,19 @@
+.AddMember-button{
+    position:absolute;
+    background-color: white;
+    color: black;
+    border:none;
+    left:85%;
+    top:20%;
+    cursor:pointer;
+    border-radius: 6px;
+    font-size:20px;
+    transition: background-color 0.3 s ease;
+}
+.AddMember-button:hover{
+    background-color: rgb(255, 208, 0);
+}
+.ficon {
+    width:40px;
+    height: 40px;
+}

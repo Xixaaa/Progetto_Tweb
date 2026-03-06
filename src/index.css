@@ -1,0 +1,44 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /*color-scheme: light dark;*/
+  background-color: #FFF6E5;
+}
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  padding :0;
+}
+
+/*@media (prefers-color-scheme: light) {
+  :root {
+    color: #ffffff;
+    background-color: #ffffff;
+  }
+  button {
+    background-color: #1a1a1a;
+  }
+}*/
+
+/*.logo {
+  margin: 0 auto;
+  width: 250px; /* Mantiene la larghezza a 250px 
+  height: auto; /* Mantiene le proporzioni corrette per evitare che il logo sia schiacciato 
+  position: absolute;
+  top: 20px; /* Posiziona il logo in alto 
+  left: 50%;
+  transform: translateX(-50%); /* Centra il logo orizzontalmente 
+}
+.header-logo {
+  /*--display: block;
+  margin: 0 auto;
+  width: 150px; /* Mantiene la larghezza a 250px 
+  height: auto; /* Mantiene le proporzioni corrette per evitare che il logo sia schiacciato 
+  position: absolute;
+  top: 20px; /* Posiziona il logo in alto 
+}*/

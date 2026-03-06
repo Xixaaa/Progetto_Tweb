@@ -1,0 +1,49 @@
+  .category {
+    flex: 0 0 220px;          /* larghezza fissa */
+    min-height: 160px;        /* altezza minima */
+    background-color: #fff;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  
+    display: flex;
+    flex-direction: column;   /* ricette impilate verticalmente */
+  }
+
+.category_tag {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.category_recipes {
+  display:flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+.category_recipes .recipe {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 0.9rem;
+}
+
+
+.add-recipe-btn {
+  padding: 8px 14px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-recipe-btn:hover {
+  background-color: #1e7e34;
+}
